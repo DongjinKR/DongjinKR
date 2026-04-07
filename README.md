@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm DongJin</h1>
-<h3 align="center">AI Engineer @ Cross Compass</h3>
+<h3 align="center">AI Engineer</h3>
 
-- 📫 How to reach me **seo.dongjin@cross-compass.com**
+- 📫 How to reach me ** **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
